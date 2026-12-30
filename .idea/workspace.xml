@@ -4,9 +4,7 @@
     <option name="autoReloadType" value="ALL" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="6e3a5fd2-d39b-4100-b8e3-d4008924ebca" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-    </list>
+    <list default="true" id="6e3a5fd2-d39b-4100-b8e3-d4008924ebca" name="Changes" comment="" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -107,7 +105,7 @@
     "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "codeWithMe.voiceChat.enabledByDefault": "false",
-    "git-widget-placeholder": "master",
+    "git-widget-placeholder": "main",
     "last_opened_file_path": "/Users/arthurryman/Documents/repositories/GitHub/agryman/acmpy",
     "node.js.detected.package.eslint": "true",
     "node.js.detected.package.tslint": "true",
@@ -178,7 +176,7 @@
       <workItem from="1793140122388" duration="2689000" />
       <workItem from="1793193029046" duration="5018000" />
       <workItem from="1793216131694" duration="28000" />
-      <workItem from="1798647667212" duration="6229000" />
+      <workItem from="1798647667212" duration="8546000" />
     </task>
     <servers />
   </component>
