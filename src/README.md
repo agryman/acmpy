@@ -16,8 +16,10 @@ Start the venv and install the required packages
 ```shell script
 source ./venv/bin/activate
 pip install --upgrade pip
+pip install numpy pandas matplotlib jupyter mypy pytest pytest-mypy
+pip install Sphinx sphinx-math-dollar numpydoc
+pip install sympy scipy
 pip install setuptools build twine
-pip install jupyter matplotlib seaborn sympy scipy mypy pytest numpy pandas
 deactivate
 ```
 

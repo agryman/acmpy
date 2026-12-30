@@ -85,27 +85,27 @@ def example_4_5():
 class TestReadCSV:
     """Tests the read_csv() function."""
 
-    def test_read_csv(self, example_4_5, allclose):
+    def test_read_csv(self, example_4_5):
         L_matrix = read_csv('example-4-5/05050/1/repxspace/rwc-ham.csv')
-        assert allclose(L_matrix, example_4_5, atol=1e-8)
+        np.testing.assert_allclose(L_matrix, example_4_5, rtol=1e-5, atol=1e-8)
 
 
 class TestRepXspace:
     """Tests the RepXspace() function."""
 
-    def test_ham11_01010(self, allclose):
+    def test_ham11_01010(self):
         ham11: OperatorSum = ACM_Hamiltonian(c11=1)
         L_matrix: NDArrayFloat = RepXspace(ham11, 1.0, 2.5, 0, 1, 0, 1, 0)
         assert shape(L_matrix) == (2, 2)
         L_matrix_expected: NDArrayFloat = \
             list_to_ndarray([[-2.5, 1.58113883],
                              [1.58113883, -4.5]])
-        assert allclose(L_matrix, L_matrix_expected, atol=1e-8)
+        np.testing.assert_allclose(L_matrix, L_matrix_expected, rtol=1e-5, atol=1e-8)
 
     @pytest.mark.parametrize(
         "basis_type", [basis_type for basis_type in range(4)]
     )
-    def test_example_4_5_basis_type(self, basis_type, allclose):
+    def test_example_4_5_basis_type(self, basis_type):
         ACM_set_basis_type(basis_type, 0.0, 0)
 
         ham = Example_4_1_ham.ham
@@ -117,7 +117,7 @@ class TestRepXspace:
         path = f'example-4-5/05050/{basis_type}/repxspace/rwc-ham.csv'
         L_matrix_expected = read_csv(path)
 
-        assert allclose(L_matrix, L_matrix_expected)
+        np.testing.assert_allclose(L_matrix, L_matrix_expected, rtol=1e-5, atol=1e-8)
 
 
 RepXspace_Prod_cases = \
@@ -137,7 +137,7 @@ class TestRepXspace_Prod:
          for basis_type in range(4)
          for (prod, filename) in RepXspace_Prod_cases]
     )
-    def test_example_4_5(self, basis_type, prod, filename, allclose):
+    def test_example_4_5(self, basis_type, prod, filename):
         ACM_set_basis_type(basis_type, 0.0, 0)
         # ACM_set_rat_lst(Example_4_5_c.rat_lst)
         B = Example_4_1_ham.B
@@ -146,7 +146,7 @@ class TestRepXspace_Prod:
         rep = RepXspace_Prod(prod, anorm, lambda_base, 0, 5, 0, 5, 0, 0)
         path = f'example-4-5/05050/{basis_type}/repxspace-prod/{filename}.csv'
         expected = read_csv(path)
-        assert allclose(rep, expected, atol=1e-8)
+        np.testing.assert_allclose(rep, expected, rtol=1e-5, atol=1e-8)
 
 
 class Test_glb_lam_fun:

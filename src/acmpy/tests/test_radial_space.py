@@ -107,7 +107,7 @@ class TestRepRadial_bS_DS:
 
         assert math.isclose(rep[0, 0], expected)
 
-    def test_KT001(self, allclose):
+    def test_KT001(self):
         K: int = 0
         T: int = 2
         rep: NDArrayFloat = RepRadial_bS_DS(K, T, 1.0, 2.5, 0, 0, 1)
@@ -115,7 +115,7 @@ class TestRepRadial_bS_DS:
 
         expected: NDArrayFloat = np.array([[-7 / 6, 7 * math.sqrt(10) / 30],
                                            [7 * math.sqrt(10) / 30, -19 / 6]])
-        assert allclose(rep, expected)
+        np.testing.assert_allclose(rep, expected, rtol=1e-5, atol=1e-8)
 
 
 @pytest.fixture
@@ -180,11 +180,11 @@ class TestRepRadial_b2:
                 [1.870828693, 5.5, 3.000000000],
                 [0, 3.000000000, 7.5]])]
     )
-    def test_ok_lambdaa_0_2(self, lambdaa, expected, allclose):
+    def test_ok_lambdaa_0_2(self, lambdaa, expected):
         M: NDArrayFloat = RepRadial(ME_Radial_b2, lambdaa, 0, 2)
         E: NDArrayFloat = list_to_ndarray(expected)
         # assert is_nd_zeros(M - E, abs_tol=1e-8)
-        assert allclose(M, E, atol=1e-8)
+        np.testing.assert_allclose(M, E, rtol=1e-5, atol=1e-8)
 
 
 class TestRepRadial_b2_sqrt:
@@ -202,10 +202,10 @@ class TestRepRadial_b2_sqrt:
                 [0.47573443865408516, 2.2107294944926004, 0.6215720763185668],
                 [-0.06608711020447351, 0.6215720763185667, 2.666323432707639]])]
     )
-    def test_ok_lambdaa_0_2(self, lambdaa, expected, allclose):
+    def test_ok_lambdaa_0_2(self, lambdaa, expected):
         M: NDArrayFloat = RepRadial_b2_sqrt(lambdaa, 0, 2)
         E: NDArrayFloat = list_to_ndarray(expected)
-        assert allclose(M, E, atol=1e-8)
+        np.testing.assert_allclose(M, E, rtol=1e-5, atol=1e-8)
 
 
 class TestRepRadial_b2_sqrtInv:
@@ -223,7 +223,7 @@ class TestRepRadial_b2_sqrtInv:
                 [-0.14070096400728213, 0.5175181545494785, -0.12413098497731585],
                 [0.047468770908983014, -0.1241309849773159, 0.40516218501861145]])]
     )
-    def test_ok_lambdaa_0_2(self, lambdaa, expected, allclose):
+    def test_ok_lambdaa_0_2(self, lambdaa, expected):
         M: NDArrayFloat = RepRadial_b2_sqrtInv(lambdaa, 0, 2)
         E: NDArrayFloat = list_to_ndarray(expected)
-        assert allclose(M, E, atol=1e-8)
+        np.testing.assert_allclose(M, E, rtol=1e-5, atol=1e-8)

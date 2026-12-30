@@ -54,7 +54,7 @@ def ME_Radial_b2(lambdaa: float, mu_f: Nu, mu_i: Nu) -> float:
 
 
 class RadialOperator_b2(RadialOperator):
-    """This class models the $\beta^2$ operator."""
+    r"""This class models the $\beta^2$ operator."""
 
     def matrix_element(self, mu_f: Nu, mu_i: Nu) -> float:
         return ME_Radial_b2(self.basis.lambdaa, mu_f, mu_i)

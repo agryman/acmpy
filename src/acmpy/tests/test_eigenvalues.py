@@ -39,7 +39,8 @@ def solution_4x4():
 
 
 def test_solution_4x4(solution_4x4):
-    assert is_solution(*lists_to_ndarrays(solution_4x4))
+    M, vals, P = lists_to_ndarrays(solution_4x4)
+    assert is_solution(M, vals, P)
 
 
 class TestMatrix_to_ndarray:
@@ -52,7 +53,7 @@ class TestMatrix_to_ndarray:
 
         B: NDArrayFloat = Matrix_to_ndarray(A)
         assert B.shape == expected_B.shape
-        assert is_zeros((B - expected_B).flat)
+        assert is_zeros(list((B - expected_B).flat))
 
 
 class TestNdarray_to_Matrix:
@@ -94,7 +95,8 @@ def c11_010101():
 
 
 def test_c11_010101(c11_010101):
-    assert is_sorted_solution(*lists_to_ndarrays(c11_010101))
+    M, vals, P = lists_to_ndarrays(c11_010101)
+    assert is_sorted_solution(M, vals, P)
 
 
 class TestEigenfiddle:
@@ -106,4 +108,4 @@ class TestEigenfiddle:
         assert is_sorted_solution(M, eigenvalues, P)
 
         expected_eigenvalues: list[float] = c11_010101[1]
-        assert is_close(eigenvalues, expected_eigenvalues)
+        assert is_close(list(eigenvalues), expected_eigenvalues)

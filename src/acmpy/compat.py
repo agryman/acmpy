@@ -175,4 +175,4 @@ def Matrix_to_ndarray(M: Matrix) -> NDArrayFloat:
 
 def ndarray_to_Matrix(M: NDArrayFloat) -> Matrix:
     """Creates a SymPy Matrix from an NumPy 2-dimensional ndarray of floats."""
-    return Matrix(*M.shape, lambda i, j: M[i, j])
+    return Matrix(*M.shape, lambda i, j: float(M[i, j]))

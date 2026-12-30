@@ -27,23 +27,23 @@ class TestEigenfiddle:
         values: np.ndarray
         P: np.ndarray
         values, P = Eigenfiddle(M)
-        assert all(values == np.array([1, 1]))
+        assert np.array_equal(values, np.array([1, 1]))
 
     def test_ok_2_3(self):
         M: np.ndarray = np.array([[2, 0], [0, 3]])
         values: np.ndarray
         P: np.ndarray
         values, P = Eigenfiddle(M)
-        assert all(values == np.array([2, 3]))
-        assert all(P.flat == np.eye(2).flat)
+        assert np.array_equal(values, np.array([2, 3]))
+        assert np.array_equal(P, np.eye(2))
 
     def test_ok_3_2(self):
         M: np.ndarray = np.array([[3, 0], [0, 2]])
         values: np.ndarray
         P: np.ndarray
         values, P = Eigenfiddle(M)
-        assert all(values.flat == np.array([2, 3]).flat)
-        assert all(P.flat == np.array([[0, 1], [1, 0]]).flat)
+        assert np.array_equal(values, np.array([2, 3]))
+        assert np.array_equal(P, np.array([[0, 1], [1, 0]]))
 
 
 @pytest.fixture

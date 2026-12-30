@@ -53,7 +53,7 @@ class TestParseDir1Name:
 
     def test_type_error(self):
         with pytest.raises(TypeError):
-            parse_dir1_name(0)
+            parse_dir1_name(0)  # type: ignore[arg-type]
 
 
 class TestParseDir2Name:

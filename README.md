@@ -1,5 +1,5 @@
 # acmpy: Algebraic Collective Model in Python
-*Arthur Ryman, last updated 2026-10-28*
+*Arthur Ryman, last updated 2026-12-30*
 
 ## Project Structure
 
@@ -68,11 +68,15 @@ cd src
 pip install -e .
 ```
 
-Finally, save the exact version information, so you can reliably reproduce the environment:
+Finally, save the exact version information, so you can reliably reproduce the environment.
+Run this command in the project root directory:
 
 ```shell script
-pip freeze > requirements.txt
+pip freeze --exclude-editable > requirements.txt
 ```
+
+The `--exclude-editable` option omits the editable `acmpy` package,
+which is installed separately as shown above.
 
 The virtual environment is now set up.
 If you are using an integrated development environment like IntelliJ or PyCharm, configure

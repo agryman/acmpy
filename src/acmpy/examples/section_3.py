@@ -71,11 +71,13 @@ class Example_3_3_a(Fig4cExample):
         EML = ACM_Adapt(cls.ham, math.sqrt(cls.B), 2.5, 0, 15, 0, 12, 0, 12)
         Show_Eigs(EML[0], EML[2], 6, 6)
         Show_Eigs(EML[0], EML[2], 6, 0, 2)
-        Show_Rats(EML[1], EML[2], ((4, 2, 2, 2, 2), (2, 2, 2, 1), (3, 2, 1, 2), (5, 3, 1, 1, 2)))
-        Show_Rats(EML[1], EML[2], ((4, 4, 3, 2), (5, 4, 2, 3), (7, 5, 2, 2), (4, 3, 3, 1), (6, 4, 3, 3), (8, 6, 3, 3)))
-        Show_Rats(EML[1], EML[2], ((6, 6, 4, 3), (6, 6, 5, 3), (6, 5, 4, 2), (6, 5, 5, 2)))
-        Show_Rats(EML[1], EML[2], ((0, 2, 3, 1), (0, 2, 4, 1)))
-        Show_Amps(EML[1], EML[2], ((2, 2),), 6)
+        mels = EML[1]
+        assert mels is not None
+        Show_Rats(mels, EML[2], ((4, 2, 2, 2, 2), (2, 2, 2, 1), (3, 2, 1, 2), (5, 3, 1, 1, 2)))
+        Show_Rats(mels, EML[2], ((4, 4, 3, 2), (5, 4, 2, 3), (7, 5, 2, 2), (4, 3, 3, 1), (6, 4, 3, 3), (8, 6, 3, 3)))
+        Show_Rats(mels, EML[2], ((6, 6, 4, 3), (6, 6, 5, 3), (6, 5, 4, 2), (6, 5, 5, 2)))
+        Show_Rats(mels, EML[2], ((0, 2, 3, 1), (0, 2, 4, 1)))
+        Show_Amps(mels, EML[2], ((2, 2),), 6)
 
 
 class Example_3_4_a(Example):

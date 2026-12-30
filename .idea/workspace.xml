@@ -6,6 +6,19 @@
   <component name="ChangeListManager">
     <list default="true" id="6e3a5fd2-d39b-4100-b8e3-d4008924ebca" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/src/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/acmpy/compat.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/acmpy/compat.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/acmpy/examples/section_3.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/acmpy/examples/section_3.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/acmpy/radial_operators.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/acmpy/radial_operators.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/acmpy/radial_space.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/acmpy/radial_space.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/acmpy/tests/test_eigenvalues.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/acmpy/tests/test_eigenvalues.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/acmpy/tests/test_full_operators.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/acmpy/tests/test_full_operators.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/acmpy/tests/test_full_space.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/acmpy/tests/test_full_space.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/acmpy/tests/test_internal_operators.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/acmpy/tests/test_internal_operators.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/acmpy/tests/test_radial_space.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/acmpy/tests/test_radial_space.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/acmpy/tests/test_so5cg.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/acmpy/tests/test_so5cg.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/mypy.ini" beforeDir="false" afterPath="$PROJECT_DIR$/src/mypy.ini" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -27,6 +40,65 @@
     &quot;accountId&quot;: &quot;6ccef387-3bdc-4fea-9832-082d3dd5d288&quot;
   }
 }</component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0000000008302967" />
+      <entry key="MS500" value="1.0418627688149282" />
+      <entry key="S2" value="2.6839321044581688" />
+      <entry key="S5" value="4.600883387634965" />
+      <entry key="S10" value="5.646357688450747" />
+      <entry key="S30" value="6.509361501400804" />
+      <entry key="S60" value="6.749388141988696" />
+      <entry key="M2" value="6.873341894839467" />
+      <entry key="M5" value="6.949008446445516" />
+      <entry key="M10" value="6.974449185731448" />
+      <entry key="M15" value="6.9829538695314195" />
+      <entry key="M30" value="6.991470801676048" />
+      <entry key="H1" value="6.995733866449917" />
+      <entry key="H2" value="6.99786654948838" />
+      <entry key="H4" value="6.998933178792595" />
+      <entry key="D1" value="6.999822183137342" />
+      <entry key="W1" value="6.999974597264627" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="0.0" />
+      <entry key="S60" value="0.0" />
+      <entry key="M2" value="0.0" />
+      <entry key="M5" value="0.0" />
+      <entry key="M10" value="0.0" />
+      <entry key="M15" value="0.0" />
+      <entry key="M30" value="0.0" />
+      <entry key="H1" value="0.0" />
+      <entry key="H2" value="0.0" />
+      <entry key="H4" value="0.0" />
+      <entry key="D1" value="0.0" />
+      <entry key="W1" value="0.0" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="2.903345815478111E-4" />
+      <entry key="MS500" value="0.23779860917278645" />
+      <entry key="S2" value="2.3467680874958674" />
+      <entry key="S5" value="4.448165010878818" />
+      <entry key="S10" value="5.566561265054651" />
+      <entry key="S30" value="6.481945999265026" />
+      <entry key="S60" value="6.735574678137843" />
+      <entry key="M2" value="6.866408449285503" />
+      <entry key="M5" value="6.946228619819775" />
+      <entry key="M10" value="6.97305819456472" />
+      <entry key="M15" value="6.982026302331843" />
+      <entry key="M30" value="6.991006898140623" />
+      <entry key="H1" value="6.995501884687394" />
+      <entry key="H2" value="6.997750551107053" />
+      <entry key="H4" value="6.998875177726744" />
+      <entry key="D1" value="6.999812516032577" />
+      <entry key="W1" value="6.999973216243283" />
+    </decayedShown>
+  </component>
   <component name="ProblemsViewState">
     <option name="selectedTabId" value="DEPENDENCY_CHECKER_PROBLEMS_TAB" />
   </component>
@@ -39,28 +111,27 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;ASKED_SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;Python tests.pytest in tests.executor&quot;: &quot;Run&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
-    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
-    &quot;last_opened_file_path&quot;: &quot;/Users/arthurryman/Documents/repositories/GitHub/agryman/acmpy/data/so5cg&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;python.packages.toolwindow.project.migrated.to.right.top.v2&quot;: &quot;true&quot;,
-    &quot;run.code.analysis.last.selected.profile&quot;: &quot;aDefault&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ASKED_SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python tests.pytest in tests.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "master",
+    "last_opened_file_path": "/Users/arthurryman/Documents/repositories/GitHub/agryman/acmpy",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
+    "run.code.analysis.last.selected.profile": "aDefault",
+    "settings.editor.selected.configurable": "com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable"
   }
-}</component>
+}]]></component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
       <recent name="$PROJECT_DIR$/data/so5cg" />
@@ -85,9 +156,9 @@
       <option name="IS_MODULE_SDK" value="true" />
       <option name="ADD_CONTENT_ROOTS" value="true" />
       <option name="ADD_SOURCE_ROOTS" value="true" />
-      <option name="DEBUG_JUST_MY_CODE" value="false" />
       <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
       <option name="RUN_TOOL" value="" />
+      <option name="RUN_AS_SCRIPT" value="" />
       <option name="_new_keywords" value="&quot;&quot;" />
       <option name="_new_parameters" value="&quot;&quot;" />
       <option name="_new_additionalArguments" value="&quot;&quot;" />
@@ -104,7 +175,8 @@
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-python-sdk-73a66231627c-5bd6d13a2a75-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-262.10968.92" />
+        <option value="bundled-js-predefined-d6986cc7102b-9f26556bf277-JavaScript-PY-263.9005.85" />
+        <option value="bundled-python-sdk-a73a50669f77-05d4fc6e3bdb-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-263.9005.85" />
       </set>
     </attachedChunks>
   </component>
@@ -119,6 +191,7 @@
       <workItem from="1793140122388" duration="2689000" />
       <workItem from="1793193029046" duration="5018000" />
       <workItem from="1793216131694" duration="28000" />
+      <workItem from="1798647667212" duration="5111000" />
     </task>
     <servers />
   </component>
@@ -126,6 +199,6 @@
     <option name="version" value="3" />
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
-    <SUITE FILE_PATH="coverage/acmpy$pytest_in_tests.coverage" NAME="pytest in tests Coverage Results" MODIFIED="1793152183883" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/src/acmpy/tests" />
+    <SUITE FILE_PATH="coverage/acmpy$pytest_in_tests.coverage" NAME="pytest in tests Coverage Results" MODIFIED="1798648096634" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/src/acmpy/tests" />
   </component>
 </project>

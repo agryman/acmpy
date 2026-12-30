@@ -7,7 +7,7 @@ from typing import Callable
 from functools import cache
 from abc import ABC, abstractmethod
 
-from sympy import Expr, S, sqrt, simplify, Symbol, symbols, binomial, RisingFactorial
+from sympy import Expr, S, simplify, Symbol, symbols, binomial, RisingFactorial
 
 from acmpy.compat import nonnegint, require_nonnegint, is_even, iquo, is_odd, require_int, irem, NDArrayFloat
 from acmpy.eigenvalues import Eigenfiddle
@@ -303,7 +303,7 @@ def ME_Radial_bm_pl(lambdaa: float, mu_f: Nu, mu_i: Nu) -> float:
     else:
         poch_i: float = sc.poch(mu_i + 1, lambdaa - 1)
         poch_f: float = sc.poch(mu_f + 1, lambdaa)
-        return (-1) ** (mu_f - mu_i) * sqrt(poch_i / poch_f)
+        return (-1) ** (mu_f - mu_i) * math.sqrt(poch_i / poch_f)
 
 
 # # The following gives matrix elements of d/d(beta) for lambda'=lambda+1
@@ -339,7 +339,7 @@ def ME_Radial_Db_pl(lambdaa: float, mu_f: Nu, mu_i: Nu) -> float:
         poch_i: float = sc.poch(mu_i + 1, lambdaa - 1)
         poch_f: float = sc.poch(mu_f + 1, lambdaa)
         res += (-1) ** (mu_f - mu_i) * (lambdaa - 0.5) \
-               * sqrt(poch_i / poch_f)
+               * math.sqrt(poch_i / poch_f)
 
     return res
 
@@ -389,7 +389,7 @@ def ME_Radial_bm_ml(lambdaa: float, mu_f: Nu, mu_i: Nu) -> float:
     else:
         poch_f: float = sc.poch(mu_f + 1, lambdaa - 2)
         poch_i: float = sc.poch(mu_i + 1, lambdaa - 1)
-        return (-1) ** (mu_f - mu_i) * sqrt(poch_f / poch_i)
+        return (-1) ** (mu_f - mu_i) * math.sqrt(poch_f / poch_i)
 
 
 # # The following gives matrix elements of d/d(beta) for lambda'=lambda-1
