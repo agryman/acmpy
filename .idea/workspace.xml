@@ -6,19 +6,6 @@
   <component name="ChangeListManager">
     <list default="true" id="6e3a5fd2-d39b-4100-b8e3-d4008924ebca" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/src/README.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/acmpy/compat.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/acmpy/compat.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/acmpy/examples/section_3.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/acmpy/examples/section_3.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/acmpy/radial_operators.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/acmpy/radial_operators.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/acmpy/radial_space.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/acmpy/radial_space.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/acmpy/tests/test_eigenvalues.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/acmpy/tests/test_eigenvalues.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/acmpy/tests/test_full_operators.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/acmpy/tests/test_full_operators.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/acmpy/tests/test_full_space.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/acmpy/tests/test_full_space.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/acmpy/tests/test_internal_operators.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/acmpy/tests/test_internal_operators.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/acmpy/tests/test_radial_space.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/acmpy/tests/test_radial_space.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/acmpy/tests/test_so5cg.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/acmpy/tests/test_so5cg.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/mypy.ini" beforeDir="false" afterPath="$PROJECT_DIR$/src/mypy.ini" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -42,23 +29,23 @@
 }</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0000000008302967" />
-      <entry key="MS500" value="1.0418627688149282" />
-      <entry key="S2" value="2.6839321044581688" />
-      <entry key="S5" value="4.600883387634965" />
-      <entry key="S10" value="5.646357688450747" />
-      <entry key="S30" value="6.509361501400804" />
-      <entry key="S60" value="6.749388141988696" />
-      <entry key="M2" value="6.873341894839467" />
-      <entry key="M5" value="6.949008446445516" />
-      <entry key="M10" value="6.974449185731448" />
-      <entry key="M15" value="6.9829538695314195" />
-      <entry key="M30" value="6.991470801676048" />
-      <entry key="H1" value="6.995733866449917" />
-      <entry key="H2" value="6.99786654948838" />
-      <entry key="H4" value="6.998933178792595" />
-      <entry key="D1" value="6.999822183137342" />
-      <entry key="W1" value="6.999974597264627" />
+      <entry key="MS100" value="1.5248583427855564" />
+      <entry key="MS500" value="1.9163540281182114" />
+      <entry key="S2" value="2.9693353861362146" />
+      <entry key="S5" value="3.921060914736754" />
+      <entry key="S10" value="4.402202092031127" />
+      <entry key="S30" value="4.786133344650391" />
+      <entry key="S60" value="4.891128539244971" />
+      <entry key="M2" value="4.945070825197336" />
+      <entry key="M5" value="4.977917125449666" />
+      <entry key="M10" value="4.996594029394581" />
+      <entry key="M15" value="5.066949990262141" />
+      <entry key="M30" value="5.717639594162573" />
+      <entry key="H1" value="7.245223897131786" />
+      <entry key="H2" value="8.965119251114109" />
+      <entry key="H4" value="10.268532373244264" />
+      <entry key="D1" value="11.676230350679328" />
+      <entry key="W1" value="11.952803644562536" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
@@ -80,23 +67,23 @@
       <entry key="W1" value="0.0" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="2.903345815478111E-4" />
-      <entry key="MS500" value="0.23779860917278645" />
-      <entry key="S2" value="2.3467680874958674" />
-      <entry key="S5" value="4.448165010878818" />
-      <entry key="S10" value="5.566561265054651" />
-      <entry key="S30" value="6.481945999265026" />
-      <entry key="S60" value="6.735574678137843" />
-      <entry key="M2" value="6.866408449285503" />
-      <entry key="M5" value="6.946228619819775" />
-      <entry key="M10" value="6.97305819456472" />
-      <entry key="M15" value="6.982026302331843" />
-      <entry key="M30" value="6.991006898140623" />
-      <entry key="H1" value="6.995501884687394" />
-      <entry key="H2" value="6.997750551107053" />
-      <entry key="H4" value="6.998875177726744" />
-      <entry key="D1" value="6.999812516032577" />
-      <entry key="W1" value="6.999973216243283" />
+      <entry key="MS100" value="1.490287410287638" />
+      <entry key="MS500" value="1.9082369889072608" />
+      <entry key="S2" value="2.966241489859702" />
+      <entry key="S5" value="3.9194295990901553" />
+      <entry key="S10" value="4.401286592125138" />
+      <entry key="S30" value="4.785801590814727" />
+      <entry key="S60" value="4.8909590249291695" />
+      <entry key="M2" value="4.944985133517929" />
+      <entry key="M5" value="4.9778826178461975" />
+      <entry key="M10" value="4.996575211406515" />
+      <entry key="M15" value="5.066928581174238" />
+      <entry key="M30" value="5.717585959777112" />
+      <entry key="H1" value="7.245146496175579" />
+      <entry key="H2" value="8.96505206520753" />
+      <entry key="H4" value="10.268487986444836" />
+      <entry key="D1" value="11.676221010028565" />
+      <entry key="W1" value="11.952802255654243" />
     </decayedShown>
   </component>
   <component name="ProblemsViewState">
@@ -191,7 +178,7 @@
       <workItem from="1793140122388" duration="2689000" />
       <workItem from="1793193029046" duration="5018000" />
       <workItem from="1793216131694" duration="28000" />
-      <workItem from="1798647667212" duration="5111000" />
+      <workItem from="1798647667212" duration="6229000" />
     </task>
     <servers />
   </component>
