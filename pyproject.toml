@@ -32,8 +32,7 @@ testpaths = ["tests"]
 pythonpath = ["src"]
 
 [tool.mypy]
-files = ["src/acmpy", "tests"]
+files = ["src/acmpy", "tests", "scripts/performance"]
 mypy_path = "src"
-exclude = ["^src/acmpy/debug/"]
 ignore_missing_imports = true
 check_untyped_defs = true

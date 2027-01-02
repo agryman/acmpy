@@ -10,6 +10,10 @@ The code is developed using PyCharm.
 The `.idea` directory contains PyCharm files.
 
 The Python code is contained in the `src/acmpy` directory.
+The tests are in the `tests` directory.
+Developer scripts that are not part of the package are in the `scripts` directory:
+`scripts/debug` contains throwaway experiments and `scripts/performance` contains profiling scripts.
+The scripts import `acmpy`, so they need the editable install (see below).
 The package metadata and dependencies are defined in `pyproject.toml` in the project root directory.
 
 ## Virtual Environment

@@ -1,7 +1,9 @@
 # acmpy
 
 Python implementation of the Algebraic Collective Model (ACM). Package code is in `src/acmpy`; tests are in `tests/` at the project root
-(outside the package, so they aren't shipped in the wheel).
+(outside the package, so they aren't shipped in the wheel). Developer scripts that aren't part of the library are in
+`scripts/`: `scripts/debug/` (throwaway experiments) and `scripts/performance/` (profiling). They import `acmpy`,
+so running them needs the editable install.
 
 ## Environment
 - Always use the project venv: `venv/bin/python`, `venv/bin/pytest`. Don't install packages without asking.
@@ -25,10 +27,11 @@ Expected baseline: all tests and doctests pass with no warnings, and mypy report
 Treat any new failure, warning or mypy error as something to fix, not ignore.
 
 ## mypy
-- Config is `[tool.mypy]` in `pyproject.toml`: `files = ["src/acmpy"]`, `exclude = ["^src/acmpy/debug/"]`,
-  `ignore_missing_imports` and `check_untyped_defs`. Paths are relative to the project root, so run mypy from there.
+- Config is `[tool.mypy]` in `pyproject.toml`: `files = ["src/acmpy", "tests", "scripts/performance"]`,
+  `mypy_path = "src"`, `ignore_missing_imports` and `check_untyped_defs`. Paths are relative to the project root,
+  so run mypy from there.
 - `check_untyped_defs` means test function bodies are type-checked too, so test code must type-check.
-- `acmpy/debug/` holds throwaway experiments and is not type-checked.
+- `scripts/debug/` holds throwaway experiments and is not type-checked.
 - Don't add the `numpy.typing.mypy_plugin`; it is deprecated since NumPy 2.3.
 - Use `# type: ignore[<code>]` only for deliberate misuse, such as tests that check a `TypeError`.
 

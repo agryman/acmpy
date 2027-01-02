@@ -5,27 +5,39 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="6e3a5fd2-d39b-4100-b8e3-d4008924ebca" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/.idea/acmpy.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/acmpy.iml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/CLAUDE.md" beforeDir="false" afterPath="$PROJECT_DIR$/CLAUDE.md" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/README.md" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/acmpy/tests/__init__.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/acmpy/tests/test_compat.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/acmpy/tests/test_eigenvalues.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/acmpy/tests/test_full_operators.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/acmpy/tests/test_full_space.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/acmpy/tests/test_gamma.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/acmpy/tests/test_globals.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/acmpy/tests/test_hamiltonian_data.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/acmpy/tests/test_internal_operators.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/acmpy/tests/test_radial_bases.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/acmpy/tests/test_radial_me.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/acmpy/tests/test_radial_space.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/acmpy/tests/test_so5_so3_cg.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/acmpy/tests/test_so5cg.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/mypy.ini" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/setup.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pyproject.toml" beforeDir="false" afterPath="$PROJECT_DIR$/pyproject.toml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/acmpy/debug/__init__.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/acmpy/debug/debug_acm_scale.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/acmpy/debug/debug_cache_numpy.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/acmpy/debug/debug_digxspace.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/acmpy/debug/debug_eigenfiddle.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/acmpy/debug/debug_mf_radial_id.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/acmpy/debug/debug_parse_radialop_list.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/acmpy/debug/debug_repxspace.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/acmpy/debug/debug_rwc_alam.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/acmpy/debug/debug_rwc_alam_clam.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/acmpy/debug/debug_show_eigs.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/acmpy/debug/debug_sympy_binomial.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/acmpy/debug/debug_sympy_solveset.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/acmpy/debug/deug_full_space.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/acmpy/hello_world.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/acmpy/performance/Example_2_2_a_stats" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/acmpy/performance/Example_2_2_c_stats" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/acmpy/performance/Example_4_5_d_050508_stats" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/acmpy/performance/__init__.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/acmpy/performance/acm_scale_10_6_6_stats" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/acmpy/performance/acm_scale_5_12_6_stats" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/acmpy/performance/acm_scale_5_15_6_stats" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/acmpy/performance/acm_scale_5_18_6_stats" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/acmpy/performance/acm_scale_5_3_3_stats" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/acmpy/performance/acm_scale_5_3_6_stats" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/acmpy/performance/acm_scale_5_6_6_stats" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/acmpy/performance/acm_scale_5_9_6_stats" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/acmpy/performance/profile_example.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/acmpy/performance/read_stats.py" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -122,6 +134,7 @@
   "keyToString": {
     "ASKED_SHARE_PROJECT_CONFIGURATION_FILES": "true",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python tests.pytest in test_so5cg.py.executor": "Run",
     "Python tests.pytest in tests.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.git.unshallow": "true",
@@ -136,7 +149,7 @@
     "nodejs_package_manager_path": "npm",
     "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
     "run.code.analysis.last.selected.profile": "aDefault",
-    "settings.editor.selected.configurable": "terminal"
+    "settings.editor.selected.configurable": "com.intellij.pycharm.community.ide.impl.configuration.interpreter.PyWorkspaceStructureConfigurable"
   }
 }]]></component>
   <component name="RecentsManager">
@@ -153,31 +166,6 @@
       </steps>
       <method v="2" />
     </configuration>
-    <configuration name="pytest in tests" type="tests" factoryName="py.test" temporary="true" nameIsGenerated="true">
-      <module name="acmpy" />
-      <option name="ENV_FILES" value="" />
-      <option name="INTERPRETER_OPTIONS" value="" />
-      <option name="PARENT_ENVS" value="true" />
-      <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/src/acmpy/tests" />
-      <option name="IS_MODULE_SDK" value="true" />
-      <option name="ADD_CONTENT_ROOTS" value="true" />
-      <option name="ADD_SOURCE_ROOTS" value="true" />
-      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
-      <option name="RUN_TOOL" value="" />
-      <option name="RUN_AS_SCRIPT" value="" />
-      <option name="_new_keywords" value="&quot;&quot;" />
-      <option name="_new_parameters" value="&quot;&quot;" />
-      <option name="_new_additionalArguments" value="&quot;&quot;" />
-      <option name="_new_target" value="&quot;$PROJECT_DIR$/src/acmpy/tests&quot;" />
-      <option name="_new_targetType" value="&quot;PATH&quot;" />
-      <method v="2" />
-    </configuration>
-    <recent_temporary>
-      <list>
-        <item itemvalue="Python tests.pytest in tests" />
-      </list>
-    </recent_temporary>
   </component>
   <component name="SharedIndexes">
     <attachedChunks>
@@ -198,7 +186,7 @@
       <workItem from="1793140122388" duration="2689000" />
       <workItem from="1793193029046" duration="5018000" />
       <workItem from="1793216131694" duration="28000" />
-      <workItem from="1798647667212" duration="13511000" />
+      <workItem from="1798647667212" duration="15224000" />
     </task>
     <servers />
   </component>
@@ -207,5 +195,6 @@
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
     <SUITE FILE_PATH="coverage/acmpy$pytest_in_tests.coverage" NAME="pytest in tests Coverage Results" MODIFIED="1798648096634" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/src/acmpy/tests" />
+    <SUITE FILE_PATH="coverage/acmpy$pytest_in_test_so5cg_py.coverage" NAME="pytest in test_so5cg.py Coverage Results" MODIFIED="1798852125741" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
   </component>
 </project>
