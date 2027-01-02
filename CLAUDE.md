@@ -1,18 +1,23 @@
 # acmpy
 
-Python implementation of the Algebraic Collective Model (ACM). Package code is in `src/acmpy`; tests are in `src/acmpy/tests`.
+Python implementation of the Algebraic Collective Model (ACM). Package code is in `src/acmpy`; tests are in `tests/` at the project root
+(outside the package, so they aren't shipped in the wheel).
 
 ## Environment
 - Always use the project venv: `venv/bin/python`, `venv/bin/pytest`. Don't install packages without asking.
-- Package metadata: `src/setup.py`. Install it editable with `cd src && pip install -e .`.
+- Package metadata, dependencies and build backend (setuptools): `pyproject.toml` in the project root.
+  Runtime dependencies are only `numpy`, `scipy` and `sympy`; add any new runtime import to `dependencies` there.
+- The editable install (`pip install -e .` from the project root) is only needed to import `acmpy` from
+  notebooks or scripts outside `src/`. Tests and mypy don't need it.
 - SO(5) Clebsch-Gordan data must be at `~/so5cg-data/` (see README "Data Files").
 - Pinned versions: `requirements.txt` in the project root. After changing the venv, regenerate it with
   `venv/bin/python -m pip freeze --exclude-editable > requirements.txt` (the editable `acmpy` is installed separately).
 
 ## Commands
-- Tests: `venv/bin/python -m pytest -q src`
-- Doctests: `venv/bin/python -m pytest -q --doctest-modules src/acmpy`
-- Type check: `cd src && ../venv/bin/mypy acmpy`
+Run all commands from the project root.
+- Tests: `venv/bin/python -m pytest -q` (config in `[tool.pytest.ini_options]` in `pyproject.toml`)
+- Doctests: `venv/bin/python -m pytest -q --doctest-modules src/acmpy` (only the docstring examples; currently 2)
+- Type check: `venv/bin/mypy` (config in `[tool.mypy]` in `pyproject.toml`)
 - Run an example: `venv/bin/python -c "from acmpy.examples.section_3 import Example_3_3_a; Example_3_3_a.run()"`
 - Docs: `cd doc && make html`
 
@@ -20,7 +25,8 @@ Expected baseline: all tests and doctests pass with no warnings, and mypy report
 Treat any new failure, warning or mypy error as something to fix, not ignore.
 
 ## mypy
-- Config is `src/mypy.ini`: `ignore_missing_imports`, `check_untyped_defs = True`, and `exclude = acmpy/debug/`.
+- Config is `[tool.mypy]` in `pyproject.toml`: `files = ["src/acmpy"]`, `exclude = ["^src/acmpy/debug/"]`,
+  `ignore_missing_imports` and `check_untyped_defs`. Paths are relative to the project root, so run mypy from there.
 - `check_untyped_defs` means test function bodies are type-checked too, so test code must type-check.
 - `acmpy/debug/` holds throwaway experiments and is not type-checked.
 - Don't add the `numpy.typing.mypy_plugin`; it is deprecated since NumPy 2.3.

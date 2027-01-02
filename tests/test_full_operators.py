@@ -1,6 +1,4 @@
 """Tests the full_operators.py module."""
-import os.path
-
 import pytest
 import math
 import numpy as np
@@ -19,31 +17,19 @@ def read_csv(filename: str) -> NDArrayFloat:
     """Read a generated test data CSV file into a NumPy matrix.
 
     Assume the following directory layout:
-    acmpy/ - the repository root
+    <repository root>/
     - generated/ - the directory containing generated files
     -- CSV files containing test data
-    - src/ - the directory containing source files
-    -- acmpy/ - the package directory
-    --- tests/ - the directory containing test files
-    ---- Python modules containing test cases
+    - tests/ - the directory containing test files
+    -- Python modules containing test cases
     """
 
-    tests_dir = Path(__file__).parent
-    while tests_dir.name != 'tests':
-        tests_dir = tests_dir.parent
+    tests_dir: Path = Path(__file__).resolve().parent
     assert tests_dir.name == 'tests'
 
-    package_dir = tests_dir.parent
-    assert package_dir.name == 'acmpy'
-
-    src_dir = package_dir.parent
-    assert src_dir.name == 'src'
-
-    root_dir = src_dir.parent
-    assert root_dir.name == 'acmpy'
-
-    data_path = os.path.join(root_dir, 'generated', filename)
-    matrix = np.loadtxt(data_path, delimiter=',')
+    root_dir: Path = tests_dir.parent
+    data_path: Path = root_dir / 'generated' / filename
+    matrix: NDArrayFloat = np.loadtxt(data_path, delimiter=',')
 
     return matrix
 

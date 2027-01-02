@@ -1,5 +1,5 @@
 # acmpy: Algebraic Collective Model in Python
-*Arthur Ryman, last updated 2026-12-30*
+*Arthur Ryman, last updated 2027-01-01*
 
 ## Project Structure
 
@@ -10,6 +10,7 @@ The code is developed using PyCharm.
 The `.idea` directory contains PyCharm files.
 
 The Python code is contained in the `src/acmpy` directory.
+The package metadata and dependencies are defined in `pyproject.toml` in the project root directory.
 
 ## Virtual Environment
 
@@ -58,15 +59,18 @@ pip install sympy scipy
 pip install setuptools build twine
 ```
 
+The package is built with `setuptools`, as specified in `pyproject.toml`.
 Note that since Python 3.12, `venv` no longer installs `setuptools` by default.
-It is required by `src/setup.py`.
 
-Install the source code as an editable package.
+To import `acmpy` from Jupyter notebooks or from scripts outside the `src` directory,
+install the source code as an editable package.
+Run this command in the project root directory:
 
 ```shell
-cd src
 pip install -e .
 ```
+
+The tests and type checks do not need the editable install.
 
 Finally, save the exact version information, so you can reliably reproduce the environment.
 Run this command in the project root directory:
@@ -107,6 +111,12 @@ To launch the Jupyter notebook server:
 jupyter notebook
 ```
 
+To use `tikzmagic` in a Jupyter notebook, install it as follows:
+
+```shell script
+pip install git+https://github.com/mkrphys/ipython-tikzmagic.git
+```
+
 To deactivate the virtual environment:
 
 ```shell script
@@ -115,22 +125,22 @@ deactivate
 
 ## Building and Publishing
 
-The package metadata is defined in `src/setup.py`.
-To build the source distribution and wheel:
+The package metadata is defined in `pyproject.toml`.
+This `README.md` file is used as the package description on PyPI.
+To build the source distribution and wheel, run this command in the project root directory:
 
 ```shell script
-cd src
 python -m build
 ```
 
-The distribution files are written to the `src/dist` directory.
+The distribution files are written to the `dist` directory.
 To upload them to PyPI:
 
 ```shell script
 twine upload dist/*
 ```
 
-Remember to increment `version` in `src/setup.py` before each upload,
+Remember to increment `version` in `pyproject.toml` before each upload,
 because PyPI won't accept a version that has already been uploaded.
 
 ## Documentation
@@ -153,18 +163,34 @@ Open the `index.html` file in a Web browser.
 
 This project uses `pytest` for testing.
 
-Tests are placed in the `tests` directory within each module directory
-and are named using the prefix `test_`. For example, the tests for `so5cg.py`
+Tests are placed in the `tests` directory in the project root
+and are named using the prefix `test_`. For example, the tests for `src/acmpy/so5cg.py`
 are defined in the file `tests/test_so5cg.py`.
+Some tests read test data from CSV files in the `generated` directory.
 
+The `pytest` settings are in the `[tool.pytest.ini_options]` section of `pyproject.toml`.
 To run all the tests, run the following command in the project root directory:
 
-> pytest
+```shell script
+pytest
+```
 
 Tests are also included in the docstrings of the Python source files.
-To run the docstring tests, run the following command.
+To run the docstring tests, run the following command in the project root directory:
 
-> pytest --doctest-modules
+```shell script
+pytest --doctest-modules src/acmpy
+```
+
+## Type Checking
+
+This project uses `mypy` for type checking.
+The `mypy` settings are in the `[tool.mypy]` section of `pyproject.toml`.
+To type check the code, run the following command in the project root directory:
+
+```shell script
+mypy
+```
 
 ## Data Files
 
@@ -201,4 +227,4 @@ from acmpy.so5_so3_cg import SO5CGConfig
 SO5CGConfig.set_base_directory('/path/to/so5cg-data/')
 ```
 
-Note that the tests in `src/acmpy/tests/test_so5cg.py` always read from `~/so5cg-data/`.
+Note that the tests in `tests/test_so5cg.py` always read from `~/so5cg-data/`.

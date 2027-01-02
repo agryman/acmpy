@@ -4,7 +4,29 @@
     <option name="autoReloadType" value="ALL" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="6e3a5fd2-d39b-4100-b8e3-d4008924ebca" name="Changes" comment="" />
+    <list default="true" id="6e3a5fd2-d39b-4100-b8e3-d4008924ebca" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/acmpy.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/acmpy.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLAUDE.md" beforeDir="false" afterPath="$PROJECT_DIR$/CLAUDE.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/README.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/acmpy/tests/__init__.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/acmpy/tests/test_compat.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/acmpy/tests/test_eigenvalues.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/acmpy/tests/test_full_operators.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/acmpy/tests/test_full_space.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/acmpy/tests/test_gamma.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/acmpy/tests/test_globals.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/acmpy/tests/test_hamiltonian_data.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/acmpy/tests/test_internal_operators.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/acmpy/tests/test_radial_bases.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/acmpy/tests/test_radial_me.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/acmpy/tests/test_radial_space.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/acmpy/tests/test_so5_so3_cg.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/acmpy/tests/test_so5cg.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/mypy.ini" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/setup.py" beforeDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -114,7 +136,7 @@
     "nodejs_package_manager_path": "npm",
     "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
     "run.code.analysis.last.selected.profile": "aDefault",
-    "settings.editor.selected.configurable": "com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable"
+    "settings.editor.selected.configurable": "terminal"
   }
 }]]></component>
   <component name="RecentsManager">
@@ -176,7 +198,7 @@
       <workItem from="1793140122388" duration="2689000" />
       <workItem from="1793193029046" duration="5018000" />
       <workItem from="1793216131694" duration="28000" />
-      <workItem from="1798647667212" duration="8546000" />
+      <workItem from="1798647667212" duration="13511000" />
     </task>
     <servers />
   </component>
